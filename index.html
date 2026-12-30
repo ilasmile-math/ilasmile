@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ILASMILE Math | Online Maths Tuition for Grade 9 &amp; 10 (CBSE &amp; ICSE) 2027–28</title>
+<meta name="description" content="Live online Mathematics tuition for Grade 9 and 10, CBSE and ICSE. Small batches, regular practice, board-exam preparation. Free trial class – 2027–28 admissions open.">
+<link rel="icon" href="assets/logo.webp" type="image/webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0f2a5c; --navy-d:#0a1d42; --gold:#f6b800; --gold-d:#d99e00;
+  --sky:#eaf1ff; --ink:#1c2740; --muted:#5b6784; --wa:#1fa855; --wa-d:#168a45;
+  --card:#fff; --r:22px; --shadow:0 10px 30px rgba(15,42,92,.12);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--ink);background:#fff;line-height:1.6;overflow-x:hidden;min-height:100vh;display:flex;flex-direction:column}
+main{flex:0 0 auto}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,92%);margin-inline:auto}
+section{padding:84px 0;position:relative}
+h1,h2,h3{line-height:1.2;color:var(--navy)}
+h2{font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;letter-spacing:-.5px}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);background:var(--gold);padding:6px 14px;border-radius:99px;margin-bottom:14px}
+.sec-head{text-align:center;max-width:680px;margin:0 auto 46px}
+.sec-head p{color:var(--muted);margin-top:10px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:1rem;padding:14px 26px;border-radius:99px;border:2px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;font-family:inherit}
+.btn:hover{transform:translateY(-3px)}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 8px 22px rgba(31,168,85,.4)}
+.btn-wa:hover{background:var(--wa-d)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn svg{width:20px;height:20px;fill:currentColor}
+
+/* nav */
+header{position:sticky;top:0;z-index:50;background:rgba(10,29,66,.92);backdrop-filter:blur(10px)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;letter-spacing:.5px}
+.brand img{width:44px;height:44px;border-radius:50%;background:#fff}
+.brand span em{font-style:normal;color:var(--gold)}
+nav ul{display:flex;gap:26px;list-style:none;align-items:center}
+nav a.l{color:#dbe5ff;font-size:.92rem;font-weight:500;transition:color .2s}
+nav a.l:hover{color:var(--gold)}
+.nav .btn{padding:9px 18px;font-size:.88rem}
+
+/* hero */
+.hero{background:radial-gradient(1200px 600px at 85% -10%,#2a56b8 0%,transparent 60%),linear-gradient(160deg,var(--navy-d),var(--navy) 60%,#1b3f85);color:#fff;padding:72px 0 96px;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.pill{display:inline-flex;gap:8px;align-items:center;background:rgba(246,184,0,.16);border:1px solid rgba(246,184,0,.5);color:var(--gold);padding:7px 16px;border-radius:99px;font-size:.82rem;font-weight:600;margin-bottom:20px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--gold);animation:pulse 1.6s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(246,184,0,.7)}100%{box-shadow:0 0 0 12px rgba(246,184,0,0)}}
+.hero h1{color:#fff;font-size:clamp(2.2rem,5.2vw,3.7rem);font-weight:800;letter-spacing:-1px}
+.hero h1 .g{color:var(--gold);position:relative;white-space:nowrap}
+.hero h1 .g::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:6px;background:var(--gold);opacity:.35;border-radius:6px}
+.hero p.lead{color:#cfdcff;font-size:1.1rem;margin:18px 0 28px;max-width:520px}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:30px}
+.facts{display:flex;flex-wrap:wrap;gap:12px}
+.fact{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:16px;padding:10px 16px;font-size:.85rem}
+.fact b{display:block;color:var(--gold);font-size:1rem}
+.hero-art{position:relative;display:grid;place-items:center;min-height:460px}
+.hero-art .card1{width:min(340px,78%);border-radius:22px;box-shadow:0 30px 60px rgba(0,0,0,.45);transform:rotate(3deg);border:6px solid #fff;animation:float 6s ease-in-out infinite}
+.hero-art .card2{position:absolute;width:min(230px,50%);left:-4%;bottom:-2%;border-radius:18px;box-shadow:0 20px 40px rgba(0,0,0,.4);transform:rotate(-7deg);border:5px solid #fff;animation:float 7s ease-in-out -2s infinite}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -14px}}
+.sym{position:absolute;font-weight:800;color:rgba(255,255,255,.14);user-select:none;pointer-events:none;animation:drift 9s ease-in-out infinite}
+@keyframes drift{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-22px) rotate(8deg)}}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:60px;background:#fff;clip-path:ellipse(75% 100% at 50% 100%)}
+
+/* strip */
+.strip{padding:0;margin-top:-34px;z-index:5}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden}
+.strip .it{padding:22px 16px;text-align:center;border-right:1px solid #eef1f8}
+.strip .it:last-child{border:0}
+.strip .it b{display:block;font-size:1.25rem;color:var(--navy);font-weight:800}
+.strip .it span{font-size:.82rem;color:var(--muted)}
+
+/* programmes */
+.programs{background:var(--sky)}
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.pcard{background:#fff;border-radius:var(--r);padding:34px;box-shadow:var(--shadow);position:relative;overflow:hidden;transition:transform .3s}
+.pcard:hover{transform:translateY(-6px)}
+.pcard .big{position:absolute;right:-10px;top:-30px;font-size:9rem;font-weight:800;color:var(--sky);line-height:1;z-index:0}
+.pcard>*{position:relative;z-index:1}
+.tags{display:flex;gap:8px;margin:10px 0 10px}
+.when{display:inline-block;background:var(--sky);border:1px solid #cfdcff;color:var(--navy);font-size:.85rem;padding:6px 14px;border-radius:99px;margin-top:10px}
+.tag{font-size:.75rem;font-weight:700;background:var(--navy);color:#fff;padding:4px 12px;border-radius:99px}
+.tag.o{background:var(--gold);color:var(--navy)}
+.pcard h3{font-size:1.6rem}
+.pcard ul{list-style:none;margin:16px 0 22px}
+.pcard li{padding:7px 0 7px 32px;position:relative;color:var(--ink)}
+.pcard li::before{content:"✓";position:absolute;left:0;top:8px;width:22px;height:22px;border-radius:50%;background:var(--gold);color:var(--navy);font-size:.78rem;font-weight:800;display:grid;place-items:center}
+.pcard .btn{font-size:.9rem;padding:11px 22px}
+
+/* why */
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.why{background:#fff;border:1px solid #e6ebf7;border-radius:var(--r);padding:28px;transition:all .3s}
+.why:hover{border-color:var(--gold);box-shadow:var(--shadow);transform:translateY(-5px)}
+.why .ic{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-size:1.7rem;background:var(--sky);border:2px solid var(--gold);margin-bottom:16px}
+.why h3{font-size:1.1rem;margin-bottom:6px}
+.why p{color:var(--muted);font-size:.93rem}
+
+/* teacher */
+.teacher{margin-top:26px;background:linear-gradient(135deg,var(--sky),#fff);border:2px solid var(--gold);border-radius:var(--r);padding:24px 28px;display:flex;gap:20px;align-items:center}
+.teacher .tic{flex:0 0 64px;height:64px;border-radius:50%;background:var(--navy);display:grid;place-items:center;font-size:1.8rem}
+.teacher h3{font-size:1.15rem;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:var(--navy);color:#fff;font-size:.82rem;font-weight:600;padding:5px 14px;border-radius:99px}
+.chips span:last-child{background:var(--gold);color:var(--navy)}
+
+/* steps */
+.steps{background:linear-gradient(160deg,var(--navy-d),var(--navy));color:#fff}
+.steps h2{color:#fff}.steps .sec-head p{color:#cfdcff}
+.sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;counter-reset:s}
+.step{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:var(--r);padding:30px;position:relative}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:-20px;left:26px;width:44px;height:44px;border-radius:50%;background:var(--gold);color:var(--navy);font-weight:800;font-size:1.2rem;display:grid;place-items:center;box-shadow:0 6px 16px rgba(0,0,0,.3)}
+.step h3{color:#fff;margin:10px 0 6px;font-size:1.15rem}
+.step p{color:#cfdcff;font-size:.93rem}
+
+/* roadmap */
+.road{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;position:relative;counter-reset:r}
+.road::before{content:"";position:absolute;left:12%;right:12%;top:30px;border-top:3px dashed var(--gold);z-index:0}
+.rd{position:relative;z-index:1;text-align:center;padding:0 8px}
+.rd .dot{width:60px;height:60px;border-radius:50%;margin:0 auto 16px;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-size:1.5rem;font-weight:800;border:4px solid #fff;box-shadow:0 8px 20px rgba(15,42,92,.25)}
+.rd.end .dot{background:var(--gold);color:var(--navy)}
+.rd h3{font-size:1.05rem;margin-bottom:6px}
+.rd p{color:var(--muted);font-size:.9rem}
+.soon{display:inline-block;background:#e7ecf8;color:var(--navy);font-weight:700;padding:11px 22px;border-radius:99px;font-size:.9rem;cursor:default}
+.notify{display:block;margin-top:10px;font-size:.85rem;color:var(--muted)}
+.notify a{color:var(--navy);font-weight:600;text-decoration:underline}
+
+/* timings + dates */
+.dates{background:var(--sky)}
+.dgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.dcard.g9{border-top-color:var(--navy)}
+.timing{max-width:820px;margin:34px auto 0;background:#fff;border-radius:var(--r);padding:26px 30px;box-shadow:var(--shadow);text-align:center}
+.timing .tt{font-weight:700;color:var(--navy);font-size:1.1rem;margin-bottom:14px}
+.timing .tg{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:14px}
+.timing .tg div{background:var(--sky);border-radius:14px;padding:12px 8px}
+.timing .tg b{display:block;color:var(--navy);font-size:.95rem}
+.timing .tg span{color:var(--muted);font-size:.88rem}
+.timing p{color:var(--muted);font-size:.92rem}
+.dcard{background:#fff;border-radius:var(--r);padding:28px;text-align:center;box-shadow:var(--shadow);border-top:6px solid var(--gold)}
+.dcard small{font-weight:700;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;font-size:.75rem}
+.dcard b{display:block;font-size:1.3rem;color:var(--navy);margin:8px 0 4px;font-weight:800}
+.dcard span{color:var(--muted);font-size:.9rem}
+
+/* faq */
+.faq{max-width:780px;margin-inline:auto}
+details{background:#fff;border:1px solid #e3e9f6;border-radius:16px;margin-bottom:12px;overflow:hidden;transition:box-shadow .2s}
+details[open]{box-shadow:var(--shadow);border-color:var(--gold)}
+summary{cursor:pointer;list-style:none;padding:18px 54px 18px 22px;font-weight:600;color:var(--navy);position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:20px;top:50%;translate:0 -50%;width:28px;height:28px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-size:1.2rem;font-weight:700;transition:transform .2s}
+details[open] summary::after{content:"–"}
+details p{padding:0 22px 20px;color:var(--muted)}
+
+/* enquiry */
+.enq{background:linear-gradient(160deg,var(--navy-d),var(--navy) 55%,#1b3f85);color:#fff}
+.enq .grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.enq h2{color:#fff}
+.enq p{color:#cfdcff;margin-top:12px}
+.enq ul{list-style:none;margin-top:22px}
+.enq li{padding:6px 0;color:#e7eeff}
+form{background:#fff;color:var(--ink);padding:32px;border-radius:var(--r);box-shadow:0 30px 60px rgba(0,0,0,.35)}
+form h3{margin-bottom:4px}
+form .sub{color:var(--muted)!important;font-size:.88rem;margin:0 0 18px}
+label{display:block;font-weight:600;font-size:.86rem;margin:14px 0 6px;color:var(--navy)}
+input,select{width:100%;padding:13px 14px;border-radius:12px;border:2px solid #e1e7f5;font:inherit;background:#f8faff;transition:border .2s}
+input:focus,select:focus{outline:0;border-color:var(--gold);background:#fff}
+form .btn{width:100%;justify-content:center;margin-top:22px}
+.err{color:#c62828;font-size:.85rem;margin-top:12px;min-height:0}
+.thanks{background:#fff;color:var(--ink);padding:36px 32px;border-radius:var(--r);box-shadow:0 30px 60px rgba(0,0,0,.35);text-align:center}
+.thanks[hidden]{display:none}
+.thanks .tick{width:70px;height:70px;border-radius:50%;background:var(--wa);color:#fff;font-size:2.2rem;font-weight:800;display:grid;place-items:center;margin:0 auto 14px}
+.thanks h3{font-size:1.4rem;margin-bottom:8px}
+.enq .thanks p{color:var(--muted);margin-bottom:18px}
+.enq .thanks .note{margin-top:10px;margin-bottom:0;font-size:.78rem}
+.enq form .note{font-size:.78rem;color:var(--muted);text-align:center;margin-top:10px}
+
+/* footer */
+footer{background:var(--navy-d);color:#b9c8ee;padding:46px 0 90px;font-size:.92rem;flex:1 0 auto}
+.fgrid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:26px;align-items:center}
+footer .brand{margin-bottom:6px}
+footer a{color:var(--gold);font-weight:600}
+.copy{text-align:center;margin-top:28px;font-size:.8rem;opacity:.7}
+
+/* floating WA */
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 26px rgba(31,168,85,.55);animation:ring 2.4s infinite}
+.fab svg{width:32px;height:32px;fill:#fff}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(31,168,85,.6)}70%,100%{box-shadow:0 0 0 20px rgba(31,168,85,0)}}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:900px){
+  nav ul li:not(:last-child){display:none}
+  .hero .grid,.enq .grid,.pgrid,.sgrid{grid-template-columns:1fr}
+  .dgrid{grid-template-columns:1fr 1fr}
+  .why-grid{grid-template-columns:1fr 1fr}
+  .strip .wrap{grid-template-columns:1fr 1fr}
+  .strip .it:nth-child(2){border-right:0}
+  .strip .it:nth-child(-n+2){border-bottom:1px solid #eef1f8}
+  .hero-art{min-height:380px;order:-1}
+  section{padding:48px 0}
+  .sec-head{margin-bottom:32px}
+  .sgrid{gap:36px}
+  .road{grid-template-columns:1fr;gap:30px}
+  .road::before{display:none}
+  .hero-art{min-height:330px}
+}
+@media(max-width:560px){.dgrid{grid-template-columns:1fr}.timing .tg{grid-template-columns:1fr}.why-grid{grid-template-columns:1fr}.hero{padding-top:44px}}
+@media(max-width:600px){
+  section{padding:36px 0}
+  h2{font-size:1.45rem}
+  .sec-head{margin-bottom:22px}
+  .sec-head p{font-size:.9rem}
+  .hero{padding:26px 0 60px}
+  .hero h1{font-size:2rem}
+  .hero p.lead{font-size:.95rem;margin:12px 0 18px}
+  .pill{margin-bottom:12px;font-size:.75rem}
+  .hero-art{min-height:0;margin-bottom:4px}
+  .hero-art .card1{width:min(220px,60%)}
+  .hero-art .card2{display:none}
+  .cta-row{gap:10px;margin-bottom:18px}
+  .btn{padding:12px 20px;font-size:.92rem}
+  .facts{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+  .fact{padding:8px 10px;font-size:.68rem;border-radius:12px}
+  .fact b{font-size:.76rem}
+  .strip{margin-top:-20px}
+  .strip .it{padding:12px 8px}
+  .strip .it b{font-size:.98rem}
+  .programs{padding-top:60px!important}
+  .pcard{padding:22px}
+  .pcard h3{font-size:1.3rem}
+  .pcard li{padding:5px 0 5px 30px;font-size:.92rem}
+  .pcard .big{font-size:6rem;top:-14px}
+  .why-grid{grid-template-columns:1fr 1fr;gap:12px}
+  .why{padding:16px}
+  .why .ic{width:44px;height:44px;font-size:1.3rem;margin-bottom:10px;border-radius:14px}
+  .why h3{font-size:.95rem}
+  .why p{font-size:.8rem;line-height:1.45}
+  .teacher{flex-direction:column;text-align:center;padding:20px 16px;gap:12px}
+  .teacher .chips{justify-content:center}
+  .sgrid{gap:26px}
+  .step{padding:20px}
+  .road{grid-template-columns:1fr 1fr;gap:20px 10px}
+  .rd{padding:0 2px}
+  .rd .dot{width:46px;height:46px;font-size:1.2rem;margin-bottom:8px}
+  .rd h3{font-size:.92rem}
+  .rd p{font-size:.8rem}
+  .dgrid{grid-template-columns:1fr 1fr;gap:12px}
+  .dcard{padding:16px 10px}
+  .dcard b{font-size:1rem;margin:6px 0 2px}
+  .dcard small{font-size:.63rem}
+  .dcard span{font-size:.78rem}
+  .timing{padding:18px 14px;margin-top:22px}
+  .timing .tg{grid-template-columns:1fr 1fr 1fr;gap:8px}
+  .timing .tg div{padding:8px 4px}
+  .timing .tg b{font-size:.8rem}
+  .timing .tg span{font-size:.72rem}
+  summary{padding:14px 48px 14px 16px;font-size:.92rem}
+  details p{font-size:.9rem}
+  .ctaband{padding:20px 18px!important}
+  section:has(.ctaband){padding-bottom:36px!important}
+  .enq .grid{gap:22px}
+  .enq ul{display:none}
+  form{padding:22px}
+  footer{padding:30px 0 34px!important}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="assets/logo.webp" alt="ILASMILE Math logo"><span>ILASMILE <em>Math</em></span></a>
+    <nav><ul>
+      <li><a class="l" href="#programmes">Programmes</a></li>
+      <li><a class="l" href="#why">Why Us</a></li>
+      <li><a class="l" href="#how">How It Works</a></li>
+      <li><a class="l" href="#faq">FAQ</a></li>
+      <li><a class="btn btn-wa" href="#enquire">Free Trial</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <span class="sym" style="left:4%;top:12%;font-size:5rem">Σ</span>
+  <span class="sym" style="left:48%;top:6%;font-size:3.4rem;animation-delay:-3s">π</span>
+  <span class="sym" style="left:8%;bottom:14%;font-size:4rem;animation-delay:-5s">√x</span>
+  <span class="sym" style="right:6%;bottom:10%;font-size:4.6rem;animation-delay:-2s">∞</span>
+  <div class="wrap grid">
+    <div>
+      <span class="pill"><i></i> 2027–28 Admissions Open</span>
+      <h1>Strong Foundations.<br><span class="g">Confident Futures.</span></h1>
+      <p class="lead">Live, interactive online Mathematics tuition for <b>CBSE and ICSE</b> students. <b>Grade 10 admissions are open</b> – Grade 9 admissions open from April 2027. Clear concepts, regular practice and board-exam confidence, in small batches.</p>
+      <div class="cta-row">
+        <a class="btn btn-wa" href="#enquire"><svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.4.7 4.7 1.9 6.600L3.200 29l7.100-1.900a12.500 12.500 0 0 0 5.700 1.400c7 0 12.600-5.600 12.600-12.500S23 3 16 3zm0 22.800c-1.900 0-3.700-.5-5.300-1.500l-.4-.2-4.200 1.100 1.100-4.100-.3-.4a10.200 10.200 0 0 1-1.600-5.500C5.300 9.700 10.100 5 16 5s10.700 4.700 10.700 10.500S21.900 25.800 16 25.800zm5.900-7.700c-.3-.2-1.900-.9-2.200-1-.3-.1-.5-.2-.7.200-.2.300-.8 1-1 1.200-.2.200-.4.200-.7.100-.3-.2-1.400-.5-2.600-1.600-1-.9-1.600-1.900-1.800-2.200-.2-.3 0-.5.100-.7l.5-.6c.1-.2.200-.3.300-.5.100-.2 0-.4 0-.6l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400-.3.300-1.200 1.200-1.200 2.800s1.200 3.300 1.400 3.500c.2.200 2.400 3.700 5.900 5.100 3.500 1.400 3.500.9 4.100.9.600-.1 1.900-.8 2.200-1.600.3-.8.300-1.400.2-1.600-.1-.2-.3-.3-.6-.4z"/></svg> Book a FREE Trial Class</a>
+        <a class="btn btn-ghost" href="tel:+919187423533">📞 Call +91 91874 23533</a>
+      </div>
+      <div class="facts">
+        <div class="fact">Grade 10 batch starts<b>February 2027</b></div>
+        <div class="fact">Grade 10 free trial<b>Last week of January 2027</b></div>
+        <div class="fact">Grade 9 admissions open<b>From April 2027</b></div>
+      </div>
+    </div>
+    <div class="hero-art">
+      <img class="card1" src="assets/flyer1.webp" alt="ILASMILE Grade 10 Mathematics admissions flyer">
+      <img class="card2" src="assets/flyer2.webp" alt="Start Grade 10 Maths in February 2027 flyer">
+    </div>
+  </div>
+</section>
+
+<!-- STRIP -->
+<section class="strip rv">
+  <div class="wrap">
+    <div class="it"><b>Grade 10 Maths</b><span>Admissions open · Grade 9 from April</span></div>
+    <div class="it"><b>CBSE &amp; ICSE</b><span>Both boards</span></div>
+    <div class="it"><b>Live Online</b><span>Interactive classes</span></div>
+    <div class="it"><b>Small Batches</b><span>Personal attention</span></div>
+  </div>
+</section>
+
+<!-- PROGRAMMES -->
+<section id="programmes" class="programs" style="margin-top:-34px;padding-top:110px">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="eyebrow">Programmes</span><h2>Pick the right Maths programme</h2><p>Structured, board-aligned and taught live – so your child understands, practises and improves every week.</p></div>
+    <div class="pgrid">
+      <div class="pcard rv"><span class="big">10</span>
+        <div class="tags"><span class="tag">CBSE</span><span class="tag o">ICSE</span></div>
+        <h3>Grade 10 Mathematics</h3>
+        <div class="when">📅 Batch starts <b>February 2027</b> · Admissions open</div>
+        <ul>
+          <li>Complete syllabus coverage with detailed explanations</li>
+          <li>Board-style practice and assessments</li>
+          <li>Revision plans and progress tracking</li>
+          <li>Early start gives a comfortable pace – no last-minute pressure</li>
+        </ul>
+        <a class="btn btn-navy" href="#enquire">Enquire for Grade 10 →</a>
+      </div>
+      <div class="pcard rv"><span class="big">9</span>
+        <div class="tags"><span class="tag">CBSE</span><span class="tag o">ICSE</span></div>
+        <h3>Grade 9 Mathematics</h3>
+        <div class="when">📅 Admissions open from <b>April 2027</b></div>
+        <ul>
+          <li>Strong fundamentals, built step by step</li>
+          <li>Problem-solving skills and logical thinking</li>
+          <li>Regular practice and doubt clarification</li>
+          <li>Smooth preparation for Grade 10</li>
+        </ul>
+        <span class="soon">Admissions open from April 2027</span>
+        <span class="notify">Want to be notified? <a href="https://wa.me/919187423533?text=Hello%21%20Please%20notify%20me%20when%20Grade%209%20Mathematics%20admissions%20open." target="_blank" rel="noopener">Message us on WhatsApp</a></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="eyebrow">Why ILASMILE</span><h2>Maths that makes sense – and makes your child smile</h2></div>
+    <div class="why-grid">
+      <div class="why rv"><div class="ic">💡</div><h3>Concept Clarity</h3><p>We explain the “why” behind every formula so students understand, not just memorise.</p></div>
+      <div class="why rv"><div class="ic">👥</div><h3>Small Batches</h3><p>Focused groups mean more interaction, individual attention and quick doubt clearing.</p></div>
+      <div class="why rv"><div class="ic">💻</div><h3>Live Interactive Classes</h3><p>Real-time online classes where students ask, answer and solve together.</p></div>
+      <div class="why rv"><div class="ic">✍️</div><h3>Regular Practice</h3><p>Structured worksheets and board-style questions to build speed and accuracy.</p></div>
+      <div class="why rv"><div class="ic">📝</div><h3>Assessments &amp; Revision</h3><p>Regular tests and revision cycles to keep learning on track before exams.</p></div>
+      <div class="why rv"><div class="ic">📈</div><h3>Progress Tracking</h3><p>Parents stay informed about how their child is improving, month by month.</p></div>
+    </div>
+    <div class="teacher rv">
+      <div class="tic">🎓</div>
+      <div>
+        <h3>Taught by an experienced Mathematics teacher</h3>
+        <div class="chips"><span>M.Sc. Mathematics</span><span>B.Ed.</span><span>18+ years of teaching experience</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<section style="padding:0 0 70px">
+  <div class="wrap rv ctaband" style="background:linear-gradient(135deg,var(--gold),#ffd54a);border-radius:var(--r);padding:32px 36px;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;box-shadow:var(--shadow)">
+    <div><h3 style="font-size:1.35rem">Questions? Chat with us on WhatsApp</h3><p style="color:#4a4220">We reply with batch timings, fees and trial class details.</p></div>
+    <a class="btn btn-wa" href="https://wa.me/919187423533?text=Hello%21%20I%20would%20like%20to%20know%20more%20about%20ILASMILE%20Math." target="_blank" rel="noopener">Chat on WhatsApp</a>
+  </div>
+</section>
+
+<!-- HOW -->
+<section id="how" class="steps">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="eyebrow">How it works</span><h2>Start in 3 simple steps</h2><p>No commitment needed – try a class first.</p></div>
+    <div class="sgrid">
+      <div class="step rv"><h3>Send an enquiry</h3><p>Fill the quick form below or message us on WhatsApp with your child’s board.</p></div>
+      <div class="step rv"><h3>Attend a FREE trial class</h3><p>Experience our live teaching style in the last week of January 2027 (Grade 10).</p></div>
+      <div class="step rv"><h3>Join your batch</h3><p>Love the class? Reserve a seat. Grade 10 batches start February 2027.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ROADMAP -->
+<section id="roadmap">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="eyebrow">Grade 10 roadmap</span><h2>From a February start to exam-ready</h2><p>A clear path, so your child never has to rush at the last minute.</p></div>
+    <div class="road">
+      <div class="rd rv"><div class="dot">1</div><h3>Get an early start</h3><p>Begin in February 2027 – well before the rush.</p></div>
+      <div class="rd rv"><div class="dot">2</div><h3>Build strong fundamentals</h3><p>Concept clarity first, so every new chapter makes sense.</p></div>
+      <div class="rd rv"><div class="dot">3</div><h3>Cover the syllabus at a comfortable pace</h3><p>Regular practice, assessments and doubt clearing along the way.</p></div>
+      <div class="rd end rv"><div class="dot">★</div><h3>Be exam-ready</h3><p>Board-style practice and focused revision with confidence.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- DATES -->
+<section class="dates">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="eyebrow">Mark your calendar</span><h2>Batch details</h2><p>Free trial class first – then your child joins the batch.</p></div>
+    <div class="dgrid">
+      <div class="dcard rv"><small>Grade 10 · Free trial class</small><b>Last week of January 2027</b><span>Experience a live class – no obligation</span></div>
+      <div class="dcard rv"><small>Grade 10 · Batch starts</small><b>February 2027</b><span>CBSE &amp; ICSE</span></div>
+      <div class="dcard rv g9"><small>Grade 9 · Free trial planned</small><b>End of March 2027</b><span>Before the April batch</span></div>
+      <div class="dcard rv g9"><small>Grade 9 · Admissions open</small><b>From April 2027</b><span>CBSE &amp; ICSE</span></div>
+    </div>
+    <div class="timing rv">
+      <div class="tt">🕒 Class timings</div>
+      <div class="tg">
+        <div><b>Grade 10</b><span>7:00 – 8:30 PM</span></div>
+        <div><b>Grade 9</b><span>5:30 – 7:00 PM</span></div>
+        <div><b>Sessions</b><span>3 per week · 1.5 hours each</span></div>
+      </div>
+      <p>All classes are live and interactive, online.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="eyebrow">FAQ</span><h2>Parents often ask</h2></div>
+    <div class="faq rv">
+      <details><summary>Which grades and boards do you teach?</summary><p>We teach Mathematics for Grade 9 and Grade 10, for both CBSE and ICSE students.</p></details>
+      <details><summary>When does Grade 9 admission open?</summary><p>Grade 9 admissions open from April 2027, with a free trial class planned for the end of March 2027. Message us on WhatsApp if you’d like to be notified.</p></details>
+      <details><summary>Are the classes live or recorded?</summary><p>All classes are live and interactive, so students can ask questions and get their doubts cleared on the spot.</p></details>
+      <details><summary>How big are the batches?</summary><p>We keep batches small so that every student gets individual attention and regular feedback.</p></details>
+      <details><summary>Is there a free trial class?</summary><p>Yes! For Grade 10, the free trial class is in the last week of January 2027, before the batch starts in February 2027. Send us an enquiry to reserve a spot. A Grade 9 trial class is planned for the end of March 2027.</p></details>
+      <details><summary>Why should Grade 10 start in February?</summary><p>An early start lets your child build strong fundamentals and cover the syllabus at a comfortable pace – so they are exam-ready without last-minute pressure.</p></details>
+      <details><summary>What are the fees and batch timings?</summary><p>Classes are live online, 3 sessions per week of 1.5 hours each. Grade 10 runs from 7:00 to 8:30 PM and Grade 9 from 5:30 to 7:00 PM. We share the fee details on WhatsApp – just send an enquiry.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ENQUIRY -->
+<section id="enquire" class="enq">
+  <div class="wrap grid">
+    <div class="rv">
+      <span class="eyebrow">Free trial class</span>
+      <h2>Book your child’s free trial class</h2>
+      <p>Share three quick details and we’ll contact you on WhatsApp with the trial class details, timings and fees.</p>
+      <ul>
+        <li>✅ No payment needed to enquire</li>
+        <li>✅ Grade 10 · CBSE &amp; ICSE</li>
+        <li>✅ We reply on WhatsApp with timings &amp; fees</li>
+      </ul>
+    </div>
+    <form id="enqForm" class="rv" novalidate>
+      <h3>Grade 10 Admission Enquiry</h3>
+      <p class="sub">Quick form – takes under a minute.</p>
+      <label for="pname">Parent / Guardian name *</label>
+      <input id="pname" type="text" placeholder="e.g. Priya Kumar" required autocomplete="name">
+      <label for="pphone">WhatsApp number *</label>
+      <input id="pphone" type="tel" inputmode="numeric" placeholder="10-digit mobile number" required autocomplete="tel">
+      <label for="board">Board *</label>
+      <select id="board" required><option value="">Select board</option><option>CBSE</option><option>ICSE</option></select>
+      <input id="hp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+      <p class="err" id="formErr" role="alert"></p>
+      <button class="btn btn-wa" id="sendBtn" type="submit">Request my free trial class</button>
+      <p class="note">🔒 Your details are used only to reply to your enquiry and arrange the free trial class. We do not share them with anyone.</p>
+    </form>
+    <div id="thanks" class="thanks" hidden>
+      <div class="tick">✓</div>
+      <h3>Thank you, <span id="tname"></span>!</h3>
+      <p>We’ve received your details and will contact you on WhatsApp to arrange the free trial class.</p>
+      <a class="btn btn-wa" id="waBtn" href="#" target="_blank" rel="noopener">Message us on WhatsApp now</a>
+      <p class="note">Optional – it helps us reply faster.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <div class="brand"><img src="assets/logo.webp" alt="ILASMILE Math logo"><span>ILASMILE <em>Math</em></span></div>
+        <div>Strong Foundations. Confident Futures.</div>
+      </div>
+      <div>📞 <a href="tel:+919187423533">+91 91874 23533</a> (Call / WhatsApp)<br>📷 Instagram <a href="https://www.instagram.com/ilasmile.math" target="_blank" rel="noopener">@ilasmile.math</a></div>
+    </div>
+    <div class="copy">© 2027 ILASMILE Math · Online Mathematics Tuition, Grade 9 &amp; 10</div>
+  </div>
+</footer>
+
+<a class="fab" id="fab" href="https://wa.me/919187423533?text=Hello%21%20I%20would%20like%20to%20book%20a%20free%20trial%20class." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.4.7 4.7 1.9 6.600L3.200 29l7.100-1.900a12.500 12.500 0 0 0 5.700 1.400c7 0 12.600-5.600 12.600-12.500S23 3 16 3zm0 22.800c-1.900 0-3.700-.5-5.300-1.500l-.4-.2-4.200 1.100 1.100-4.100-.3-.4a10.200 10.200 0 0 1-1.600-5.500C5.300 9.700 10.100 5 16 5s10.700 4.700 10.700 10.500S21.900 25.800 16 25.800zm5.900-7.700c-.3-.2-1.900-.9-2.200-1-.3-.1-.5-.2-.7.200-.2.300-.8 1-1 1.200-.2.200-.4.200-.7.100-.3-.2-1.400-.5-2.600-1.600-1-.9-1.600-1.900-1.800-2.200-.2-.3 0-.5.100-.7l.5-.6c.1-.2.200-.3.300-.5.100-.2 0-.4 0-.6l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400-.3.300-1.200 1.200-1.200 2.800s1.200 3.300 1.400 3.500c.2.200 2.400 3.700 5.900 5.100 3.500 1.400 3.500.9 4.100.9.600-.1 1.900-.8 2.200-1.600.3-.8.300-1.400.2-1.600-.1-.2-.3-.3-.6-.4z"/></svg>
+</a>
+
+<script>
+(function(){
+  var PHONE="919187423533";
+  // scroll reveal
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+    els.forEach(function(el,i){el.style.transitionDelay=(i%3)*90+'ms';io.observe(el)});
+  } else { els.forEach(function(el){el.classList.add('in')}) }
+
+  // enquiry -> saved to Google Sheet (via Google Form) + optional WhatsApp message
+  var FORM_URL="https://docs.google.com/forms/d/e/1FAIpQLSeU6sNRzmQx1X-sTjesHavaEm08WZD31qqY2pivruNGnClurw/formResponse";
+  var form=document.getElementById('enqForm');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var n=document.getElementById('pname'),ph=document.getElementById('pphone'),b=document.getElementById('board'),
+        err=document.getElementById('formErr'),btn=document.getElementById('sendBtn');
+    err.textContent='';
+    // phone: keep digits, drop +91 / 91 / leading 0
+    var d=ph.value.replace(/\D/g,'');
+    if(d.length===12&&d.indexOf('91')===0)d=d.slice(2);
+    if(d.length===11&&d.charAt(0)==='0')d=d.slice(1);
+    var okPhone=/^[6-9]\d{9}$/.test(d);
+    var ok=true;
+    [[n,!!n.value.trim()],[ph,okPhone],[b,!!b.value]].forEach(function(x){x[0].style.borderColor=x[1]?'':'#e5484d';if(!x[1])ok=false});
+    if(!ok){err.textContent=okPhone?'Please fill in all the fields.':'Please enter a valid 10-digit mobile number.';return}
+    if(document.getElementById('hp').value)return; // spam bot
+    btn.disabled=true;btn.textContent='Sending…';
+
+    var name=n.value.trim(), board=b.value;
+    var msg="Hello ILASMILE Math! I would like to book a FREE trial class for the Grade 10 batch starting February 2027.\n\n"+
+            "Parent/Guardian: "+name+"\n"+
+            "Student's grade: Grade 10\n"+
+            "Board: "+board+"\n\n"+
+            "Please share the trial class details, timings and fees.";
+    var waLink="https://wa.me/"+PHONE+"?text="+encodeURIComponent(msg);
+
+    var finished=false;
+    function done(saved){
+      if(finished)return; finished=true;
+      form.hidden=true;
+      var t=document.getElementById('thanks');
+      document.getElementById('tname').textContent=name;
+      document.getElementById('waBtn').href=waLink;
+      if(!saved){t.querySelector('p').textContent='We could not save your details automatically. Please tap the button below to send us your enquiry on WhatsApp.';}
+      t.hidden=false;
+    }
+    var body=new URLSearchParams();
+    body.append('entry.155815813',name);
+    body.append('entry.1540644869',d);
+    body.append('entry.1472281137',board);
+    var t0=setTimeout(function(){done(true)},8000); // don't leave the parent waiting
+    fetch(FORM_URL,{method:'POST',mode:'no-cors',body:body})
+      .then(function(){clearTimeout(t0);done(true)})
+      .catch(function(){clearTimeout(t0);done(false)});
+  });
+})();
+</script>
+</body>
+</html>
