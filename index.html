@@ -490,7 +490,7 @@ footer a{color:var(--gold);font-weight:600}
       <h3>Thank you, <span id="tname"></span>!</h3>
       <p>We’ve received your details and will contact you on WhatsApp to arrange the free trial class.</p>
       <a class="btn btn-wa" id="waBtn" href="#" target="_blank" rel="noopener">Message us on WhatsApp now</a>
-      <p class="note">Optional – it helps us reply faster.</p>
+      <p class="note">WhatsApp will open in a moment with your message ready – just tap <b>Send</b>. If it doesn’t open, tap the button above.</p>
     </div>
   </div>
 </section>
@@ -560,6 +560,8 @@ footer a{color:var(--gold);font-weight:600}
       document.getElementById('waBtn').href=waLink;
       if(!saved){t.querySelector('p').textContent='We could not save your details automatically. Please tap the button below to send us your enquiry on WhatsApp.';}
       t.hidden=false;
+      // open WhatsApp automatically with the message ready; the button stays as a fallback
+      setTimeout(function(){window.location.href=waLink},1800);
     }
     var body=new URLSearchParams();
     body.append('entry.155815813',name);
